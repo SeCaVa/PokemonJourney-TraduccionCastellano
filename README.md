@@ -6,7 +6,7 @@ Traducción no oficial al **castellano de España** de **Pokémon Journey**, el 
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
 > castellano quepa y se vea bien. Si te gusta el juego, apoya al autor original.
 
-**Versión actual: v0.41** (sobre Pokémon Journey v1.0.5 en inglés).
+**Versión actual: v0.42** (sobre Pokémon Journey v1.0.5 en inglés).
 
 ## Cómo jugar
 
@@ -14,7 +14,7 @@ Traducción no oficial al **castellano de España** de **Pokémon Journey**, el 
 2. Descarga el parche `.bps` de la [última versión](../../releases/latest).
 3. Aplica el parche **directamente sobre el Rojo Fuego** con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `F051B492`.
+4. La ROM resultante debe dar CRC32 `D4EC2F5F`.
 
 ## Qué está traducido
 
