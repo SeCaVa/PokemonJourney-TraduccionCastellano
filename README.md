@@ -4,9 +4,9 @@ Traducción no oficial al **castellano de España** de **Pokémon Journey**, el 
 
 > Todo el juego (historia, diseño, programación, mapas, gráficos, música y equilibrio) es obra de **strey**.
 > Este parche **solo traduce los textos y los gráficos con texto** y hace los ajustes imprescindibles para que el
-> castellano quepa y se vea bien. Si te gusta el juego, apoya al autor original.
+> castellano quepa y se vea bien. Añade también una Chansey opcional en el cuarto del protagonista. Si te gusta el juego, apoya al autor original.
 
-**Versión actual: v0.45** (sobre Pokémon Journey v1.0.5 en inglés).
+**Versión actual: v0.46** (sobre Pokémon Journey v1.0.5 en inglés).
 
 ## Cómo jugar
 
@@ -15,7 +15,12 @@ Traducción no oficial al **castellano de España** de **Pokémon Journey**, el 
 3. Aplica el parche **directamente sobre el Rojo Fuego** con el
    [parcheador web](https://secava.github.io/secava-parcheador/) o con [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
    No hace falta tener antes el hack en inglés: el parche ya lo lleva todo.
-4. La ROM resultante debe dar CRC32 `B8E4B06B`.
+4. La ROM resultante debe dar CRC32 `A1355A42`.
+
+## Chansey
+
+En el cuarto del protagonista hay una Chansey que ayuda a quien quiera entrenar: caramelos y vitaminas gratis,
+IV perfectos, EV de combate y EV a cero. Si no hablas con ella, el juego es igual que el original.
 
 ## Qué está traducido
 
